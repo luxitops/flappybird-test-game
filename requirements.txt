@@ -1,0 +1,12 @@
+torch
+numpy
+pandas
+streamlit
+matplotlib
+pyyaml
+transformers
+langchain
+git+https://github.com/ntasfi/PyGame-Learning-Environment.git #Es necesario clonar el repo https://github.com/ntasfi/PyGame-Learning-Environment.git y donde este instalado tu libreria ir a games/flappy/ y  pegar la carpeta assets del repo a tu libreria
+pygame==2.5.2
+watchdog
+accelerate

@@ -1,0 +1,14 @@
+lr: 0.001
+gamma: 0.99
+eps_start: 1.0
+eps_end: 0.05
+eps_decay: 0.9995
+batch: 64
+target_sync: 1000
+replay: 50000
+llm_model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+eps_decay_steps: 200000    
+learn_starts: 10000        
+train_freq: 4              
+max_grad_norm: 10.0        
+replay: 100000             
